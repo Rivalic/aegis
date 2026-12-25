@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseRepository, analyzeRepository, demoAnalysis, AegisError, API_VERSION, MAX_REQUESTS } from '../engine.mjs';
+import { parseRepository, retryTarget, analyzeRepository, demoAnalysis, AegisError, API_VERSION, MAX_REQUESTS } from '../engine.mjs';
 
 const SHA_GITHUB = 'a'.repeat(40);
 const SHA_DOCS = 'b'.repeat(40);
@@ -82,6 +82,16 @@ test('parse rejects other origins, credentials, extra paths, dot paths, and cont
     'owner/..','owner/.','-owner/repo','owner-/repo','owner--name/repo',
     'owner/re\\po','owner/re po','owner/repo\n','owner/repo\u202E','a'.repeat(40)+'/repo',
   ]) assert.throws(() => parseRepository(input), errorCode('invalid_input'));
+});
+
+test('retry target requires the same repository currently entered, not a stale previous request', () => {
+  assert.equal(retryTarget('owner/repo', 'owner/repo'), 'owner/repo');
+  assert.equal(retryTarget('Owner/Repo', 'https://github.com/owner/repo/'), 'owner/repo');
+  for (const value of ['owner/another', 'another/repo', '', 'https://example.invalid/owner/repo', 'owner/repo/issues']) {
+    assert.equal(retryTarget('owner/repo', value), null);
+  }
+  assert.equal(retryTarget('', 'owner/repo'), null);
+  assert.equal(retryTarget('invalid previous', 'owner/repo'), null);
 });
 
 test('full public review uses at most five exact unauthenticated endpoints with safe evidence', async () => {

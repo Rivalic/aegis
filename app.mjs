@@ -1,4 +1,4 @@
-import { parseRepository, analyzeRepository, demoAnalysis, AegisError } from './engine.mjs';
+import { parseRepository, retryTarget, analyzeRepository, demoAnalysis, AegisError } from './engine.mjs';
 
 const ids = ['repo-form','repo-input','analyze-btn','cancel-btn','demo-btn','retry-btn','request-status','error-message','loading-indicator','rate-limit','result-mode','repo-name','repo-description','repo-branch','repo-license','repo-state','repo-link','retrieved-at','release-status','release-tag','release-date','release-link','observed-count','missing-count','unknown-count','na-count','check-search','status-filter','check-list','check-result-count','export-btn','checklist-list','review-progress','reset-review'];
 const el = Object.fromEntries(ids.map(id => [id, document.getElementById(id)]));
@@ -140,6 +140,12 @@ function loadResult(value) {
   el['status-filter'].value = ''; el['check-search'].value = '';
   showOverview(); renderChecks(); renderChecklist();
 }
+function invalidateRetry() {
+  lastInput = '';
+  el['retry-btn'].hidden = true;
+  setError();
+  text('request-status','Repository input changed. Press Analyze to inspect this target. No request was sent.');
+}
 function stopRequest() {
   if (controller) controller.abort();
   controller = null; sequence++; setBusy(false);
@@ -217,11 +223,26 @@ el['cancel-btn'].addEventListener('click',()=>{
   text('request-status','Request cancelled. The previous result remains visible.');
   el['retry-btn'].hidden = false; el['repo-input'].focus();
 });
-el['retry-btn'].addEventListener('click',()=>{if(lastInput&&!controller)void analyze(lastInput);});
+el['retry-btn'].addEventListener('click',()=>{
+  if (controller || el['retry-btn'].hidden) return;
+  const target = retryTarget(lastInput,el['repo-input'].value);
+  if (!target) { invalidateRetry(); return; }
+  void analyze(target);
+});
 el['check-search'].addEventListener('input',renderChecks);
 el['status-filter'].addEventListener('change',renderChecks);
 el['export-btn'].addEventListener('click',exportResult);
 el['reset-review'].addEventListener('click',()=>{reviewed=new Set();renderChecklist();});
-el['repo-input'].addEventListener('input',()=>{el['repo-input'].removeAttribute('aria-invalid');});
+el['repo-input'].addEventListener('input',()=>{
+  el['repo-input'].removeAttribute('aria-invalid');
+  if (controller) return;
+  // Invalidate the previous attempt immediately when the intended target
+  // changes. Retry also rechecks the actual field for programmatic edits.
+  if (!el['retry-btn'].hidden && !retryTarget(lastInput,el['repo-input'].value)) {
+    invalidateRetry();
+  } else if (el['retry-btn'].hidden && !el['error-message'].hidden) {
+    invalidateRetry();
+  }
+});
 window.addEventListener('pagehide',()=>{if(controller)controller.abort();});
 loadDemo();
