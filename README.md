@@ -57,7 +57,7 @@ AEGIS uses documented GitHub REST API **GET** requests only (API version `2026-0
 2. [Get repository content](https://docs.github.com/en/rest/repos/contents#get-repository-content): requests only the root directory on the explicit default branch. When the response identifies conventional `.github` or `docs` directories with valid tree SHAs, [Get a tree](https://docs.github.com/en/rest/git/trees#get-a-tree) reads each pinned nonrecursive tree. This avoids requesting a file if a path changes concurrently. Only filenames/type markers are used; no file contents, blob requests, download URLs or arbitrary nested traversal.
 3. [Get the latest release](https://docs.github.com/en/rest/releases/releases#get-the-latest-release): reads an eligible published release tag, date and source link. Drafts and prereleases are excluded by this endpoint. A 404 here means no latest eligible release was returned, not necessarily no tags or prior prereleases.
 
-Public requests do not need authentication. Current [GitHub REST API rate limits](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api) include an unauthenticated primary quota of 60 requests per hour per originating IP, subject to GitHub's additional limits. A displayed quota can be unavailable if the browser cannot see the relevant response headers. There is no automatic retry or polling.
+Public requests do not need authentication. Current [GitHub REST API rate limits](https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api) include an unauthenticated primary quota of 60 requests per hour per originating IP, subject to GitHub's additional limits. A displayed quota can be unavailable if the browser cannot see the relevant response headers. There is no automatic retry or polling. Manual Retry is available only while the failed or cancelled target still matches the visible repository input; editing the target requires a new explicit Analyze action.
 
 ### Reading the statuses
 
@@ -102,7 +102,7 @@ Node loopback server -> allowlisted static UI files only
 npm test
 ```
 
-The 37-test automated suite (34 mocked API and 3 real loopback server tests) uses no credentials or live GitHub API requests. Tests cover input validation, pinned tree reads, incomplete evidence, rate limits, cancellation, redirects, response bounds and strict local server paths.
+The 38-test automated suite (35 validation/mocked API tests and 3 real loopback server tests) uses no credentials or live GitHub API requests. Tests cover input validation, pinned tree reads, incomplete evidence, rate limits, cancellation, redirects, response bounds and strict local server paths.
 
 Browser verification also exercised real public metadata requests to ARGOS and NOESIS, each using three GET requests, initial demo without API calls, safe filters, checklist, user-initiated export, synthetic error/cancel flows, responsive widths and no persistent application storage.
 

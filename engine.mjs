@@ -56,6 +56,17 @@ export function parseRepository(input) {
   return { owner, repo, fullName: owner + '/' + repo };
 }
 
+/** A retry must refer to the same repository currently visible in the input. */
+export function retryTarget(previous, visible) {
+  try {
+    const prior = parseRepository(previous).fullName;
+    const entered = parseRepository(visible).fullName;
+    return prior.toLowerCase() === entered.toLowerCase() ? entered : null;
+  } catch {
+    return null;
+  }
+}
+
 function validObject(value) {
   return value !== null && typeof value === 'object' && !Array.isArray(value);
 }
