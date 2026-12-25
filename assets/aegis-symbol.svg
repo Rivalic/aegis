@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="title desc"><title id="title">AEGIS shield mark</title><desc id="desc">Chrome shield with public evidence motif and crimson facet.</desc><defs>
+<linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#181a21"/><stop offset=".49" stop-color="#090b11"/><stop offset="1" stop-color="#140c13"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#b71943" stop-opacity=".29"/><stop offset=".55" stop-color="#661028" stop-opacity=".22"/><stop offset="1" stop-color="#3d0715" stop-opacity="0"/></radialGradient>
+<linearGradient id="chrome" x1=".09" y1=".03" x2=".91" y2=".9"><stop stop-color="#fcfdff"/><stop offset=".18" stop-color="#a3b1bd"/><stop offset=".36" stop-color="#4b5561"/><stop offset=".49" stop-color="#eff3f6"/><stop offset=".71" stop-color="#a2afbd"/><stop offset=".86" stop-color="#414b58"/><stop offset="1" stop-color="#c7d2dc"/></linearGradient>
+<linearGradient id="face" x1=".05" y1="0" x2=".9" y2="1"><stop stop-color="#25313d"/><stop offset=".45" stop-color="#151922"/><stop offset="1" stop-color="#0b1018"/></linearGradient>
+<linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fc8399"/><stop offset=".38" stop-color="#da3a5e"/><stop offset="1" stop-color="#771730"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c4ccd5"/><stop offset=".29" stop-color="#46515d"/><stop offset=".61" stop-color="#252b34"/><stop offset="1" stop-color="#733349"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b8c3ce" stroke-opacity=".045"/></pattern>
+</defs><rect x="1" y="1" width="94" height="94" rx="20" fill="url(#surface)" stroke="url(#rim)" stroke-width="2"/><circle cx="48" cy="48" r="42" fill="url(#halo)"/><circle cx="48" cy="48" r="37" fill="none" stroke="#7a4254" stroke-width=".8"/><g transform="translate(48 45) scale(.34)"><g>
+<path d="M0 -94 85 -57V8Q85 65 0 112Q-85 65 -85 8V-57Z" fill="#090b12" stroke="#262d38" stroke-width="3" transform="translate(4 7)"/>
+<path d="M0 -94 85 -57V8Q85 65 0 112Q-85 65 -85 8V-57Z" fill="url(#chrome)" stroke="#dfe5ec" stroke-width="1.1" stroke-linejoin="round"/>
+<path d="M0 -77 69 -47V8Q69 56 0 95Q-69 56 -69 8V-47Z" fill="url(#face)" stroke="#818f9d" stroke-width="1.4"/>
+<path d="M0 -94 85 -57V8Q85 65 0 112V95Q69 56 69 8V-47L0 -77Z" fill="#30404c" opacity=".47"/>
+<path d="M85 0V8Q85 65 0 112V95Q69 56 69 8V0Z" fill="url(#red)" stroke="#d74a68" stroke-width=".8"/>
+<path d="M-85 -57 0 -94 85 -57" stroke="#fbfdff" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M-33 -17h66M-33 1h66M-33 19h39" fill="none" stroke="#bfcbd6" stroke-width="7" stroke-linecap="square"/>
+<path d="M17 18h16v16H17Z" fill="#e85876"/>
+</g></g></svg>

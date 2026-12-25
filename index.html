@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark">
+  <meta name="description" content="AEGIS is a public GitHub repository readiness and evidence workbench.">
+  <title>AEGIS — Repository Health Workbench</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/aegis-symbol.svg"><link rel="stylesheet" href="./styles.css"><script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#workspace">Skip to workspace</a>
+<header class="topbar"><div class="topbar-inner">
+  <a class="brand" href="#workspace" aria-label="AEGIS workspace">
+    <svg viewBox="0 0 48 48" class="brand-mark" aria-hidden="true"><path class="shield-frame" d="M24 3 43 10v15c0 10-7 16-19 21C12 41 5 35 5 25V10Z"/><path d="m24 11 11 5v10c0 5-4 9-11 13-7-4-11-8-11-13V16Z" fill="none" stroke="#ef5273" stroke-width="1.6"/><path d="m17 25 5 5 9-11" stroke="#f2e1e7" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span><strong>AEGIS<span>.</span></strong><small>REPOSITORY HEALTH WORKBENCH</small></span>
+  </a>
+  <nav aria-label="Workspace sections"><a href="#overview">Overview</a><a href="#checks">Evidence</a><a href="#checklist">Checklist</a></nav>
+  <span class="public-badge"><i aria-hidden="true"></i> PUBLIC METADATA ONLY</span>
+</div></header>
+<main id="workspace" class="workspace">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-copy"><p class="eyebrow"><span>ΑἰΓΊΣ</span> / PROTECTIVE READINESS</p><h1 id="hero-title">Know what<br>your repo <em>shows.</em></h1><p>A public repository's hygiene and maintenance signals, with the evidence and limits kept visible. No security score. No source-code inspection.</p></div>
+  <div class="hero-art" aria-hidden="true"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><svg viewBox="0 0 210 190"><path d="M105 9 184 37v66c0 38-33 63-79 80-46-17-79-42-79-80V37Z" fill="#22161d" stroke="#d8b9c4" stroke-width="2"/><path d="M105 26 166 49v52c0 28-24 48-61 64-37-16-61-36-61-64V49Z" fill="#120e14" stroke="#a44762" stroke-width="1.4"/><path d="M105 45 146 61v37c0 20-17 35-41 45-24-10-41-25-41-45V61Z" fill="#301923" stroke="#e87994" stroke-width="1.5"/><path d="m85 97 14 14 28-32" fill="none" stroke="#f1dce3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 62h11M10 128h11m168-66h11m-11 66h11M105 0v7m0 177v6" stroke="#e65376" stroke-width="1.5"/><circle cx="105" cy="8" r="3" fill="#f96c8b"/></svg><div><span>AEGIS / READINESS</span><small>OBSERVE • VERIFY • IMPROVE</small></div></div>
+</section>
+
+<section class="command panel" aria-labelledby="inspect-title">
+  <div class="command-head"><div><span class="kicker">01 / PUBLIC REPOSITORY</span><h2 id="inspect-title">Inspect repository signals</h2></div><span class="chip">ON-DEMAND</span></div>
+  <form id="repo-form" class="repo-form" novalidate>
+    <label for="repo-input">GitHub repository identifier</label>
+    <div class="input-row"><div class="repo-field"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h11a3 3 0 0 1 3 3v15H7a4 4 0 0 1-4-4V5a2 2 0 0 1 2-2Zm-.5 13H19M7 6h8"/></svg><input id="repo-input" type="text" placeholder="owner/repository or https://github.com/owner/repo" autocomplete="off" spellcheck="false" maxlength="250" aria-describedby="api-disclosure"></div><button id="analyze-btn" class="button primary" type="submit">Analyze <span aria-hidden="true">→</span></button><button id="cancel-btn" class="button secondary" type="button" hidden>Cancel</button></div>
+  </form>
+  <div class="command-actions"><button id="demo-btn" class="button quiet" type="button">Load fictional demo</button><button id="retry-btn" class="button secondary" type="button" hidden>Retry analysis</button><span id="rate-limit" class="rate-label">GitHub rate limit: not queried.</span></div>
+  <p id="api-disclosure" class="disclosure">Analyzing sends your IP address and the entered public repository identifier to GitHub's public API. Only repository metadata, public release metadata and filenames are requested. No GitHub account, token, private repository access, or source-code collection.</p>
+  <div class="message-row"><div id="request-status" class="request-status" role="status" aria-live="polite">Ready. The demonstration is fictional and runs locally.</div><div id="loading-indicator" class="loading-indicator" hidden><i></i> Request in progress</div></div>
+  <div id="error-message" class="error-message" role="alert" hidden></div>
+</section>
+<noscript><p class="error-message">JavaScript is needed to inspect and display repository metadata. Nothing is automatically queried.</p></noscript>
+
+<section id="overview" class="section" aria-labelledby="overview-heading">
+  <div class="section-head"><div><p class="eyebrow mini">02 / OBSERVED SIGNALS</p><h2 id="overview-heading">Repository overview<span>.</span></h2></div><span id="result-mode" class="mode-chip" data-mode="demo">FICTIONAL DEMO</span></div>
+  <div class="overview-grid">
+    <article class="panel repo-overview"><header class="panel-head"><div><p class="kicker">REPOSITORY IDENTIFICATION</p><h3 id="repo-name">No repository selected</h3></div><a id="repo-link" class="text-link" hidden rel="noopener noreferrer" target="_blank">Open on GitHub ↗</a></header><p id="repo-description" class="repo-description">Load the fictional demo or inspect a public repository.</p><dl class="repo-facts"><div><dt>Default branch</dt><dd id="repo-branch">—</dd></div><div><dt>License metadata</dt><dd id="repo-license">—</dd></div><div><dt>Repository state</dt><dd id="repo-state">—</dd></div></dl><p id="retrieved-at" class="retrieved-at">No live data retrieved.</p></article>
+    <article class="panel release-overview"><header class="panel-head"><div><p class="kicker">MAINTENANCE</p><h3>Latest release</h3></div><span id="release-status" class="status-chip" data-status="unknown">Unknown</span></header><div class="release-icon" aria-hidden="true"><svg viewBox="0 0 34 34"><path d="M5 4h11l14 14-12 12L4 16Z"/><circle cx="11" cy="11" r="2.7"/></svg></div><strong id="release-tag">—</strong><p id="release-date">Release metadata not yet observed.</p><a id="release-link" class="text-link" target="_blank" rel="noopener noreferrer" hidden>Release evidence ↗</a></article>
+  </div>
+  <div class="metrics" aria-label="Evidence signal counts">
+    <article class="metric observed"><span class="metric-label"><i></i> Observed</span><strong id="observed-count">—</strong><small>Presence or metadata observed</small></article>
+    <article class="metric missing"><span class="metric-label"><i></i> Not observed</span><strong id="missing-count">—</strong><small>Not found in checked evidence</small></article>
+    <article class="metric unknown"><span class="metric-label"><i></i> Unknown</span><strong id="unknown-count">—</strong><small>Could not establish signal</small></article>
+    <article class="metric na"><span class="metric-label"><i></i> Not applicable</span><strong id="na-count">—</strong><small>Check does not apply</small></article>
+  </div>
+</section>
+<section id="checks" class="section" aria-labelledby="checks-heading">
+  <div class="section-head"><div><p class="eyebrow mini">03 / EVIDENCE AND LIMITS</p><h2 id="checks-heading">Read the evidence<span>.</span></h2><p>Filename and metadata indicators, not certifications of quality, coverage, or security.</p></div><button id="export-btn" class="button secondary" type="button" disabled>Export result JSON ↓</button></div>
+  <div class="panel checks-panel">
+    <div class="checks-toolbar"><div><h3>Repository hygiene checks</h3><p id="check-result-count" aria-live="polite">No checks loaded.</p></div><div class="check-filters"><div class="field"><label for="check-search">Search checks</label><input id="check-search" type="search" placeholder="README, workflow, release…" autocomplete="off"></div><div class="field"><label for="status-filter">Filter status</label><select id="status-filter"><option value="">All statuses</option><option value="observed">Observed</option><option value="not_observed">Not observed</option><option value="unknown">Unknown</option><option value="not_applicable">Not applicable</option></select></div></div></div>
+    <div id="check-list" class="check-list" aria-label="Repository health evidence"><p class="empty-state">Select a repository or load the fictional demo to review signals.</p></div>
+  </div>
+</section>
+
+<section id="checklist" class="section" aria-labelledby="checklist-heading">
+  <div class="section-head"><div><p class="eyebrow mini">04 / ACTIONABLE NEXT STEPS</p><h2 id="checklist-heading">Improve with intent<span>.</span></h2><p>Mark recommendations reviewed during this session. Your notes are not stored or sent anywhere.</p></div></div>
+  <div class="panel checklist-panel"><div class="checklist-heading"><div><p class="kicker">SESSION REVIEW</p><h3>Recommendation checklist</h3></div><span id="review-progress" class="chip" aria-live="polite">0 reviewed</span></div><div id="checklist-list" class="checklist-list"><p class="empty-state">Recommendations will appear when a result is loaded.</p></div><button id="reset-review" type="button" class="button quiet" disabled>Reset review marks</button></div>
+</section>
+<aside class="scope-note" aria-label="Project scope and limitations"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 21 6v7c0 5-4 8-9 11-5-3-9-6-9-11V6Z"/><path d="m8 12 3 3 5-6"/></svg><div><strong>Presence is not assurance.</strong><p>AEGIS does not scan vulnerabilities, test code, verify release integrity, review file contents, or judge project trustworthiness. Missing metadata may reflect repository structure or API scope. Unknown results are not failures. Use each source and recommendation to review the repository yourself.</p></div></aside>
+</main>
+<footer><span><strong>AEGIS<span>.</span></strong> / PUBLIC REPOSITORY READINESS</span><span>OBSERVE · VERIFY · IMPROVE</span></footer>
+</body>
+</html>

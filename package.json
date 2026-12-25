@@ -1,0 +1,15 @@
+{
+  "name": "aegis-repo-health",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public GitHub repository readiness and hygiene evidence dashboard",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

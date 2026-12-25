@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">AEGIS | Repository readiness</title>
+<desc id="desc">Original chrome shield and evidence motif within precision optical rings. Repository readiness based on public metadata, not security certification.</desc>
+<defs>
+<linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#181a21"/><stop offset=".49" stop-color="#090b11"/><stop offset="1" stop-color="#140c13"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#b71943" stop-opacity=".29"/><stop offset=".55" stop-color="#661028" stop-opacity=".22"/><stop offset="1" stop-color="#3d0715" stop-opacity="0"/></radialGradient>
+<linearGradient id="chrome" x1=".09" y1=".03" x2=".91" y2=".9"><stop stop-color="#fcfdff"/><stop offset=".18" stop-color="#a3b1bd"/><stop offset=".36" stop-color="#4b5561"/><stop offset=".49" stop-color="#eff3f6"/><stop offset=".71" stop-color="#a2afbd"/><stop offset=".86" stop-color="#414b58"/><stop offset="1" stop-color="#c7d2dc"/></linearGradient>
+<linearGradient id="face" x1=".05" y1="0" x2=".9" y2="1"><stop stop-color="#25313d"/><stop offset=".45" stop-color="#151922"/><stop offset="1" stop-color="#0b1018"/></linearGradient>
+<linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fc8399"/><stop offset=".38" stop-color="#da3a5e"/><stop offset="1" stop-color="#771730"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c4ccd5"/><stop offset=".29" stop-color="#46515d"/><stop offset=".61" stop-color="#252b34"/><stop offset="1" stop-color="#733349"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b8c3ce" stroke-opacity=".045"/></pattern>
+</defs>
+<defs><clipPath id="frame"><rect width="1200" height="320" rx="15"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="320" fill="url(#surface)"/>
+<rect width="1200" height="320" fill="url(#grid)"/>
+<ellipse cx="921" cy="158" rx="340" ry="250" fill="url(#halo)"/>
+<g fill="none" stroke="#a3acb9" stroke-width="1" opacity=".14">
+<path d="M590 305H720L766 260H1123L1220 165"/>
+<path d="M548 40H672L767 135H1120L1210 220"/>
+<path d="M610 70H668L720 122H1160"/>
+<path d="M647 288H740L799 229H1200"/>
+</g>
+<g transform="translate(934 156)">
+<circle r="144" fill="none" stroke="#7c8796" stroke-opacity=".36" stroke-width="1.0"/>
+<circle r="135" fill="none" stroke="url(#rim)" stroke-width="3.2" stroke-dasharray="115 16 62 21 155 26"/>
+<circle r="123" fill="#0e1017" fill-opacity=".8" stroke="#aab3bf" stroke-opacity=".24" stroke-width="1.3"/>
+<circle r="113" fill="none" stroke="#a74c64" stroke-opacity=".54"/>
+<circle r="99" fill="none" stroke="#939cac" stroke-opacity=".14" stroke-dasharray="1.5 6"/>
+<ellipse rx="166" ry="66" transform="rotate(-27)" stroke="#9e5065" stroke-opacity=".5" stroke-width="1.2" fill="none"/>
+<ellipse rx="166" ry="66" transform="rotate(-27)" pathLength="1000" stroke="#e35b78" stroke-width="2.3" stroke-dashoffset="-70" stroke-dasharray="105 895" fill="none"/>
+<ellipse rx="162" ry="57" transform="rotate(28)" stroke="#a4aeb9" stroke-opacity=".22" stroke-width="1.3" fill="none"/>
+<path d="M0 -155v20m0 270v20m-155 -155h20m270 0h20" stroke="#8c97a5" stroke-opacity=".42" fill="none"/>
+<path d="M128.00 0.00L134.00 0.00" stroke="#a8b6c7" stroke-opacity="0.55" stroke-width="1.5"/><path d="M129.88 17.10L132.85 17.49" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M126.54 33.91L129.43 34.68" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M121.03 50.13L123.80 51.28" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M110.85 64.00L116.05 67.00" stroke="#a8b6c7" stroke-opacity="0.55" stroke-width="1.5"/><path d="M103.93 79.75L106.31 81.57" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M92.63 92.63L94.75 94.75" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M79.75 103.93L81.57 106.31" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M64.00 110.85L67.00 116.05" stroke="#a8b6c7" stroke-opacity="0.55" stroke-width="1.5"/><path d="M50.13 121.03L51.28 123.80" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M33.91 126.54L34.68 129.43" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M17.10 129.88L17.49 132.85" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M0.00 128.00L0.00 134.00" stroke="#a8b6c7" stroke-opacity="0.55" stroke-width="1.5"/><path d="M-17.10 129.88L-17.49 132.85" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M-33.91 126.54L-34.68 129.43" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M-50.13 121.03L-51.28 123.80" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M-64.00 110.85L-67.00 116.05" stroke="#a8b6c7" stroke-opacity="0.55" stroke-width="1.5"/><path d="M-79.75 103.93L-81.57 106.31" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M-92.63 92.63L-94.75 94.75" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M-103.93 79.75L-106.31 81.57" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M-110.85 64.00L-116.05 67.00" stroke="#a8b6c7" stroke-opacity="0.55" stroke-width="1.5"/><path d="M-121.03 50.13L-123.80 51.28" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M-126.54 33.91L-129.43 34.68" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M-129.88 17.10L-132.85 17.49" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M-128.00 0.00L-134.00 0.00" stroke="#a8b6c7" stroke-opacity="0.55" stroke-width="1.5"/><path d="M-129.88 -17.10L-132.85 -17.49" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M-126.54 -33.91L-129.43 -34.68" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M-121.03 -50.13L-123.80 -51.28" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M-110.85 -64.00L-116.05 -67.00" stroke="#a8b6c7" stroke-opacity="0.55" stroke-width="1.5"/><path d="M-103.93 -79.75L-106.31 -81.57" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M-92.63 -92.63L-94.75 -94.75" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M-79.75 -103.93L-81.57 -106.31" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M-64.00 -110.85L-67.00 -116.05" stroke="#a8b6c7" stroke-opacity="0.55" stroke-width="1.5"/><path d="M-50.13 -121.03L-51.28 -123.80" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M-33.91 -126.54L-34.68 -129.43" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M-17.10 -129.88L-17.49 -132.85" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M-0.00 -128.00L-0.00 -134.00" stroke="#a8b6c7" stroke-opacity="0.55" stroke-width="1.5"/><path d="M17.10 -129.88L17.49 -132.85" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M33.91 -126.54L34.68 -129.43" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M50.13 -121.03L51.28 -123.80" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M64.00 -110.85L67.00 -116.05" stroke="#a8b6c7" stroke-opacity="0.55" stroke-width="1.5"/><path d="M79.75 -103.93L81.57 -106.31" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M92.63 -92.63L94.75 -94.75" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M103.93 -79.75L106.31 -81.57" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M110.85 -64.00L116.05 -67.00" stroke="#a8b6c7" stroke-opacity="0.55" stroke-width="1.5"/><path d="M121.03 -50.13L123.80 -51.28" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M126.54 -33.91L129.43 -34.68" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><path d="M129.88 -17.10L132.85 -17.49" stroke="#a8b6c7" stroke-opacity="0.18" stroke-width="0.8"/><g transform="translate(0 -8) scale(.88)"><g>
+<path d="M0 -94 85 -57V8Q85 65 0 112Q-85 65 -85 8V-57Z" fill="#090b12" stroke="#262d38" stroke-width="3" transform="translate(4 7)"/>
+<path d="M0 -94 85 -57V8Q85 65 0 112Q-85 65 -85 8V-57Z" fill="url(#chrome)" stroke="#dfe5ec" stroke-width="1.1" stroke-linejoin="round"/>
+<path d="M0 -77 69 -47V8Q69 56 0 95Q-69 56 -69 8V-47Z" fill="url(#face)" stroke="#818f9d" stroke-width="1.4"/>
+<path d="M0 -94 85 -57V8Q85 65 0 112V95Q69 56 69 8V-47L0 -77Z" fill="#30404c" opacity=".47"/>
+<path d="M85 0V8Q85 65 0 112V95Q69 56 69 8V0Z" fill="url(#red)" stroke="#d74a68" stroke-width=".8"/>
+<path d="M-85 -57 0 -94 85 -57" stroke="#fbfdff" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M-33 -17h66M-33 1h66M-33 19h39" fill="none" stroke="#bfcbd6" stroke-width="7" stroke-linecap="square"/>
+<path d="M17 18h16v16H17Z" fill="#e85876"/>
+</g></g></g>
+<path d="M737 64V44h27M1127 44h28v20M737 251v22h27M1155 251v22h-28" fill="none" stroke="#acb8c5" stroke-opacity=".38" stroke-width="1.3"/>
+<!-- Three abstract evidence records: no status or metric values -->
+<g opacity=".56" fill="#b4bdc7">
+<rect x="692" y="86" width="48" height="4" rx="1"/><rect x="703" y="97" width="37" height="3" rx="1"/><rect x="709" y="106" width="31" height="3" rx="1"/>
+<rect x="1135" y="203" width="45" height="4" rx="1"/><rect x="1135" y="214" width="35" height="3" rx="1"/><rect x="1135" y="223" width="24" height="3" rx="1"/>
+</g>
+<path d="M48 53h37" stroke="#e75778" stroke-width="3" stroke-linecap="round"/>
+<text x="99" y="59" font-family="ui-monospace, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="2.7" fill="#b6adb8">REPOSITORY INTELLIGENCE / PUBLIC INDEX</text>
+<text x="46" y="177" font-family="Arial, Helvetica, sans-serif" font-size="103" font-weight="800" letter-spacing="4" fill="url(#chrome)">AEGIS</text>
+<path d="M48 195H119" stroke="#df496b" stroke-width="4"/><path d="M126 195h40" stroke="#555a66" stroke-width="2"/>
+<text x="48" y="245" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#e6e3ea">Repository readiness</text>
+<text x="48" y="278" font-family="Arial, sans-serif" font-size="20" fill="#a6afbb">Public metadata / evidence-led insights</text>
+</g>
+<rect x="1" y="1" width="1198" height="318" rx="15" fill="none" stroke="url(#rim)" stroke-width="2"/>
+<path d="M17 34V17H35M1165 303h18v-18" fill="none" stroke="#dc4968" stroke-width="2"/>
+</svg>
